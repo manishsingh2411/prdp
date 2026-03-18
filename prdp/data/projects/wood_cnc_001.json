@@ -1,0 +1,53 @@
+{
+  "id": "wood_cnc_001",
+  "name": "Wood CNC Machine",
+  "created_at": "2026-03-15T13:16:26.117654+00:00",
+  "updated_at": "2026-03-15T18:54:33.236603+00:00",
+  "nodes": [
+    {
+      "id": "test2",
+      "type": "research",
+      "position": {
+        "x": 399,
+        "y": 57
+      },
+      "data": {
+        "topic": "CNC Fundamentals",
+        "notes": "A CNC router uses computer-controlled motors to move a cutting tool. ",
+        "findings": [
+          {
+            "id": "f1",
+            "text": "Need linear rails for X/Y/Z axes",
+            "tag": "concept"
+          },
+          {
+            "id": "f2",
+            "text": "NEMA 23 stepper motors recommended",
+            "tag": "product"
+          }
+        ],
+        "browserUrl": "https://www.google.com/search?q=chatgpt"
+      }
+    },
+    {
+      "id": "mmrrddv03tugk5tf1qy",
+      "type": "goaler",
+      "position": {
+        "x": 0,
+        "y": 154
+      },
+      "data": {
+        "title": "I want to design a CNC machine for building parts of furniture",
+        "description": "",
+        "status": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "mms3axgaw4pji2hux3e",
+      "source": "mmrrddv03tugk5tf1qy",
+      "target": "test2"
+    }
+  ]
+}

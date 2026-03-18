@@ -1,0 +1,42 @@
+{
+  "id": "f582c8260cd1",
+  "name": "Stool Building",
+  "created_at": "2026-03-15T13:19:55.513024+00:00",
+  "updated_at": "2026-03-16T06:46:43.229337+00:00",
+  "nodes": [
+    {
+      "id": "mmrs7ybudxmajfwpqcd",
+      "type": "goaler",
+      "position": {
+        "x": 67,
+        "y": 134
+      },
+      "data": {
+        "title": "I wnat to build a wooden stool",
+        "description": "It will be used to sit and put on shoes",
+        "status": ""
+      }
+    },
+    {
+      "id": "mmstkxlgxpmxskj9n3",
+      "type": "research",
+      "position": {
+        "x": 524,
+        "y": 87
+      },
+      "data": {
+        "topic": "Wood procurement",
+        "notes": "Need to identify what wood  would be good for stool",
+        "findings": [],
+        "browserUrl": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "mmstlttkyssrgrqvecq",
+      "source": "mmrs7ybudxmajfwpqcd",
+      "target": "mmstkxlgxpmxskj9n3"
+    }
+  ]
+}

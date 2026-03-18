@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "test2",
+      "type": "research",
+      "position": {
+        "x": 500,
+        "y": 60
+      },
+      "data": {
+        "topic": "CNC Fundamentals",
+        "notes": "A CNC router uses computer-controlled motors to move a cutting tool.",
+        "findings": [
+          {
+            "id": "f1",
+            "text": "Need linear rails for X/Y/Z axes",
+            "tag": "concept"
+          },
+          {
+            "id": "f2",
+            "text": "NEMA 23 stepper motors recommended",
+            "tag": "product"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mmrrddv03tugk5tf1qy",
+      "type": "goaler",
+      "position": {
+        "x": 0,
+        "y": 154
+      },
+      "data": {
+        "title": "",
+        "description": "",
+        "status": ""
+      }
+    },
+    {
+      "id": "mmrrdfzjd473e5u3n4c",
+      "type": "research",
+      "position": {
+        "x": 375,
+        "y": 105
+      },
+      "data": {
+        "topic": "",
+        "notes": "",
+        "findings": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "mmrrdmhlg3nebxisic4",
+      "source": "mmrrddv03tugk5tf1qy",
+      "target": "mmrrdfzjd473e5u3n4c"
+    }
+  ]
+}

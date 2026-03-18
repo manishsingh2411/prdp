@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FMPT Board — Intelligent Whiteboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- ══ Projects View ══ -->
+    <section id="projects-view" class="view">
+      <header class="projects-header">
+        <div>
+          <h1>FMPT Board</h1>
+          <p class="projects-subtitle">Your project boards</p>
+        </div>
+        <button id="new-project-btn" class="btn-primary">+ New Project</button>
+      </header>
+      <div id="projects-grid" class="projects-grid">
+        <!-- filled by JS -->
+      </div>
+    </section>
+
+    <!-- ══ Board View ══ -->
+    <section id="board-view" class="view" style="display:none">
+      <aside id="sidebar">
+        <div class="sidebar-header">
+          <button id="back-btn" class="back-btn" title="Back to projects">← Projects</button>
+          <h2 id="project-name" class="project-name-editable" contenteditable="true">Untitled</h2>
+          <p>Drag elements onto the canvas</p>
+        </div>
+        <div class="sidebar-item" draggable="true" data-type="goaler">
+          <div class="sidebar-item-label">🎯 Goaler</div>
+          <div class="sidebar-item-desc">Define goals & track progress</div>
+        </div>
+        <div class="sidebar-item" draggable="true" data-type="research">
+          <div class="sidebar-item-label">🔬 Research</div>
+          <div class="sidebar-item-desc">Research & tag findings</div>
+        </div>
+        <div class="sidebar-item" draggable="true" data-type="note">
+          <div class="sidebar-item-label">📝 Note</div>
+          <div class="sidebar-item-desc">Free-form notes & intuition</div>
+        </div>
+        <div class="sidebar-footer">
+          <button id="save-btn" class="save-btn" title="Save board">💾 Save</button>
+          <span id="save-status" class="save-status"></span>
+        </div>
+      </aside>
+      <main id="canvas-wrapper">
+        <svg id="connections-svg"></svg>
+        <div id="canvas"></div>
+      </main>
+
+      <!-- ── Browser Panel (right side) ── -->
+      <div id="browser-panel" class="browser-panel hidden">
+        <div class="bp-header">
+          <div class="bp-tabs" id="bp-tabs"></div>
+          <button id="bp-close-all" class="bp-close-all" title="Close panel">✕</button>
+        </div>
+        <div class="bp-toolbar">
+          <button id="bp-back" class="bp-nav-btn" title="Back">←</button>
+          <button id="bp-forward" class="bp-nav-btn" title="Forward">→</button>
+          <input type="text" id="bp-url" class="bp-url" placeholder="Search Google or enter URL..." />
+          <button id="bp-go" class="bp-nav-btn" title="Go">↵</button>
+          <button id="bp-newtab" class="bp-nav-btn" title="Open in new tab">↗</button>
+        </div>
+        <div class="bp-viewport" id="bp-viewport">
+          <!-- iframes are appended here, only one visible at a time -->
+          <div class="bp-empty" id="bp-empty">
+            <div class="bp-empty-icon">🌐</div>
+            <p>Search Google or enter a URL above</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
